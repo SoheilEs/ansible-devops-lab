@@ -1,0 +1,9 @@
+- name: Provison Devops Lab Environment
+  hosts: app-server
+  become: true
+
+  roles:
+    - common
+    - docker
+    - app
+    - nginx
